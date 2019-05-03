@@ -1,120 +1,239 @@
-Operator: Bitwise OR
-Operator: Block Side Solidity
-Operator: Max Input
-Operator: Block Hardness
 Constant: Tau
-Trick: Summon Hail
-Operator: Is Visible
-Selector: Indexed Element
-Trick: Clairvoyance
-Trick: Repair
-Trick: Channeled Debug
-Selector: Charge Density
-Trick: Labeled Channeled Debug
-Trick: Conjure Text
-Trick: Silence
-Macro: Defaulted Vector
-Trick: Place Directional Block
-Operator: Block Light
-Trick: Freeze Block
-Macro: Strong Caster Raycast
-Trick: Supress Next Trick
-Trick: Detonate
-Operator: Get Comment
-Selector: Nearby Falling Blocks
-Trick: Conjure Pulsar Sequence
-Operator: Closest To Line
-Suppressor: Vector
-Operator: Degrees To Radians
-Trick: Undeploy Elytra
-Macro: Caster Raycast
-Operator: List Union
-Operator: Recompose Number
-Operator: Vector Fallback
-Trick: Rotate Block
-Trick: Covering Pulse
-Trick: Smelt Block Sequence
-Trick: Break Loop
-Trick: Labeled Debug
-Operator: Distance From Ground
-Operator: Can Receive Energy
-Operator: Stored Energy
-Trick: Conjure Pulsar
-Trick: Emit Note
-Operator: Vector Weak Raycast
-Selector: Nearby Players
-Operator: Get Damage
-Operator: Get Comment Value
-Operator: Get Sign Text
-Trick: Conjure Gravity Block Sequence
-Selector: Eidos Timestamp
-Operator: Vector Axis Weak Raycast
-Operator: Bitwise AND
-Operator: Vector Absolute
-Operator: Block Comparator
-Trick: Canopy Pulse
-Operator: Radians To Degrees
-Operator: Max Output
-Trick: Conjure Star
-Operator: List Intersection
-Selector: Keypad Digit
-Trick: Firework
-Macro: Strong Axis Caster Raycast
-Macro: Axis Caster Raycast
-Operator: Max Energy Stored
-Operator: Bitwise SHL
-Operator: Truncate
-Trick: Night Vision
-Trick: Conjure Gravity Block
-Selector: Glowing
-Operator: Bitwise NOT
-Trick: Plant
-Trick: Deploy Elytra
-Trick: Conjure Ethereal Block Sequence
-Trick: Till Sequence
-Operator: Vector Axis Strong Raycast
-Trick: Form Burst
-Operator: Vector Strong Raycast
-Trick: Soothe
-Operator: Root
-Operator: Bitwise SHR
-Macro: Weak Caster Raycast
-Trick: Broadcast
+
 Cross Connector
-Operator: Evaluate Comment
-Trick: Collapse Block Sequence
-Selector: Empty List
-Operator: Elytra Deployed
-Selector: Afflicted by Potions
-Selector: Success Counter
-Trick: Wild Pulse
-Trick: Conjure Pulsar Light
-Trick: Plant Sequence
-Trick: Conjure Circle
-Operator: List Exclusion
-Operator: Can Extract Energy
-Operator: Visualize Number
-Trick: Conjure Ethereal Block
-Trick: Move Block Sequence
-Selector: Caster Energy
-Trick: Particle Trail
-Trick: Slot Change
+
+Macro: Axis Caster Raycast
+
+Macro: Caster Raycast
+
+Macro: Defaulted Vector
+
+Macro: Strong Axis Caster Raycast
+
+Macro: Strong Caster Raycast
+
 Macro: Weak Axis Caster Raycast
-Trick: Till
-Trick: Riot
-Operator: List Size
-Operator: Rotate Vector
-Selector: Nearby Rideables
-Operator: Entity Raycast
-Operator: Bitwise XOR
-Selector: Visible Entities
-Trick: Spin Chamber
-Operator: Planar Normal Vector
+
+Macro: Weak Caster Raycast
+
+Operator: Bitwise AND
+
 Operator: Bitwise LSHR
-Operator: Signum
-Trick: Flashbang
-Trick: Slot Match
-Selector: Caster Battery
-Selector: Last Transmission
-Trick: Gathering Pulse
+
+Operator: Bitwise NOT
+
+Operator: Bitwise OR
+
+Operator: Bitwise SHL
+
+Operator: Bitwise SHR
+
+Operator: Bitwise XOR
+
+Operator: Block Comparator
+
+Operator: Block Hardness
+
+Operator: Block Light
+
+Operator: Block Side Solidity
+
+Operator: Can Extract Energy
+
+Operator: Can Receive Energy
+
+Operator: Closest To Line
+
+Operator: Degrees To Radians
+
+Operator: Distance From Ground
+
+Operator: Elytra Deployed
+
+Operator: Entity Raycast
+
+Operator: Evaluate Comment
+
+Operator: Get Comment
+
+Operator: Get Comment Value
+
+Operator: Get Damage
+
 Operator: Get Metadata
+
+Operator: Get Sign Text
+
+Operator: Is Visible
+
+Operator: List Exclusion
+
+Operator: List Intersection
+
+Operator: List Size
+
+Operator: List Union
+
+Operator: Max Energy Stored
+
+Operator: Max Input
+
+Operator: Max Output
+
+Operator: Planar Normal Vector
+
+Operator: Radians To Degrees
+
+Operator: Recompose Number
+
+Operator: Root 
+
+Operator: Rotate Vector
+
+Operator: Signum
+
+Operator: Stored Energy
+
+Operator: Truncate
+
+Operator: Vector Absolute
+
+Operator: Vector Axis Strong Raycast
+
+Operator: Vector Axis Weak Raycast
+
+Operator: Vector Fallback
+
+Operator: Vector Strong Raycast
+
+Operator: Vector Weak Raycast
+
+Operator: Visualize Number
+
+Selector: Afflicted by Potions
+
+Selector: Caster Battery
+
+Selector: Caster Energy
+
+Selector: Charge Density
+
+Selector: Eidos Timestamp
+
+Selector: Empty List
+
+Selector: Glowing
+
+Selector: Indexed Element
+
+Selector: Keypad Digit
+
+Selector: Last Transmission
+
+Selector: Nearby Falling Blocks
+
+Selector: Nearby Players
+
+Selector: Nearby Rideables
+
+Selector: Success Counter
+
+Selector: Visible Entities
+
+Suppressor: Vector
+
+Trick: Break Loop
+
+Trick: Broadcast
+
+Trick: Canopy Pulse
+
+Trick: Channeled Debug
+
+Trick: Clairvoyance
+
+Trick: Collapse Block Sequence
+
+Trick: Conjure Circle
+
+Trick: Conjure Ethereal Block
+
+Trick: Conjure Ethereal Block Sequence
+
+Trick: Conjure Gravity Block
+
+Trick: Conjure Gravity Block Sequence
+
+Trick: Conjure Pulsar
+
+Trick: Conjure Pulsar Light
+
+Trick: Conjure Pulsar Sequence
+
+Trick: Conjure Star
+
+Trick: Conjure Text
+
+Trick: Covering Pulse
+
+Trick: Deploy Elytra
+
+Trick: Detonate
+
+Trick: Emit Note
+
+Trick: Firework
+
+Trick: Flashbang
+
+Trick: Form Burst
+
+Trick: Freeze Block
+
+Trick: Gathering Pulse
+
+Trick: Labeled Channeled Debug
+
+Trick: Labeled Debug
+
+Trick: Move Block Sequence
+
+Trick: Night Vision
+
+Trick: Particle Trail
+
+Trick: Place Directional Block
+
+Trick: Plant
+
+Trick: Plant Sequence
+
+Trick: Repair
+
+Trick: Riot
+
+Trick: Rotate Block
+
+Trick: Silence
+
+Trick: Slot Change
+
+Trick: Slot Match
+
+Trick: Smelt Block Sequence
+
+Trick: Soothe
+
+Trick: Spin Chamber
+
+Trick: Summon Hail
+
+Trick: Supress Next Trick
+
+Trick: Till
+
+Trick: Till Sequence
+
+Trick: Undeploy Elytra
+
+Trick: Wild Pulse
