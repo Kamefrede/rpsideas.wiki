@@ -1,1 +1,1 @@
-work in progress
+everything but the spell piece section is done
