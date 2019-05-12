@@ -28,3 +28,7 @@ Comes in 16 different flavours, capable of storing a Gauss Rifle or a CAD on the
 Shift + Right-Click when placed in world to open them, and right-click to store or take away items from it.
 
 Right-Click while in hand to open a GUI that allows you to store or take away items from it.
+
+Crafting recipe is
+
+![](https://awo.oooooooooooooo.ooo/i/meo4.png) (Replace the wool with other coloured wool to get the different variants)
