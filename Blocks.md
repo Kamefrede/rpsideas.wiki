@@ -11,7 +11,7 @@ Comes in 16 different flavours, aesthethic block, emits light in the dark, craft
 
 ![](https://awo.oooooooooooooo.ooo/i/hyax.png)
 
-Comes in 16 different flavours,d ark counterpart to the regular Flow Plates, crafting recipe is
+Comes in 16 different flavours, dark counterpart to the regular Flow Plates, crafting recipe is
 
 ![](https://awo.oooooooooooooo.ooo/i/s2u3.png) (replace bone meal with other dyes for different colours)
 
