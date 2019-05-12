@@ -31,4 +31,4 @@ Right-Click while in hand to open a GUI that allows you to store or take away it
 
 Crafting recipe is
 
-![](https://awo.oooooooooooooo.ooo/i/meo4.png) (Replace the wool with other coloured wool to get the different variants)
+![](https://awo.oooooooooooooo.ooo/i/meo4.png) (Replace the wool with other colours to get the different cases)
