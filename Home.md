@@ -1,1 +1,1 @@
-everything but the spell piece section is done
+Here you'll find descriptions for everything the mod does!
