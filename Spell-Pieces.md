@@ -1,239 +1,468 @@
-Constant: Tau
 
-Cross Connector
+## Suppressor: Vector
 
-Macro: Axis Caster Raycast
+Replaces error vectors with 0 length vectors
 
-Macro: Caster Raycast
+## Operator: Rotate Vector
 
-Macro: Defaulted Vector
+Rotates a vector around an axis
 
-Macro: Strong Axis Caster Raycast
+## Operator: Vector Fallback
 
-Macro: Strong Caster Raycast
+Uses the fallback vector if the target has 0 length
 
-Macro: Weak Axis Caster Raycast
+## Trick: Till Sequence
 
-Macro: Weak Caster Raycast
+Tills blocks starting at the given position
 
-Operator: Bitwise AND
+## Trick: Till
 
-Operator: Bitwise LSHR
+Tills a block at the given position
 
-Operator: Bitwise NOT
+## Trick: Supress Next Trick
 
-Operator: Bitwise OR
+Disables the next trick if input is within (-1,1)
 
-Operator: Bitwise SHL
+## Trick: Summon Hail
 
-Operator: Bitwise SHR
+Summons a hail particle, the more power you use, the more damage it does
 
-Operator: Bitwise XOR
+## Trick: Spin Chamber
 
-Operator: Block Comparator
+Selects the next or the previous bullet depending on input
 
-Operator: Block Hardness
+## Trick: Emit Note
 
-Operator: Block Light
+Plays a note block sound
 
-Operator: Block Side Solidity
+## Trick: Soothe
 
-Operator: Can Extract Energy
+Calms down mobs and delays a primed TNT explosion
 
-Operator: Can Receive Energy
+## Trick: Smelt Block Sequence
 
-Operator: Closest To Line
+Smelts blocks in a defined direction starting in a given position
 
-Operator: Degrees To Radians
+## Trick: Slot Match
 
-Operator: Distance From Ground
+Changes the building slot to match the block at the given position
 
-Operator: Elytra Deployed
+## Trick: Slot Change
 
-Operator: Entity Raycast
+Changes the building slot to one of the 36 inventory slots.
 
-Operator: Evaluate Comment
+## Trick: Silence
 
-Operator: Get Comment
+Silences an area around a position temporarily
 
-Operator: Get Comment Value
+## Trick: Rotate Block
 
-Operator: Get Damage
+Rotates a block
 
-Operator: Get Metadata
+## Trick: Riot
 
-Operator: Get Sign Text
+Angers mobs and makes primed TNT explode
 
-Operator: Is Visible
+## Trick: Repair
 
-Operator: List Exclusion
+Imbues Psimetal tools and armor with your PSI energy
 
-Operator: List Intersection
+## Trick: Conjure Pulsar Sequence
 
-Operator: List Size
+Conjures a sequence of redstone emitting blocks
 
-Operator: List Union
+## Trick: Conjure Pulsar Light
 
-Operator: Max Energy Stored
+Conjures a redstone emitting light in the given position
 
-Operator: Max Input
+## Trick: Conjure Pulsar
 
-Operator: Max Output
+Conjures a redstone emitting block in the given position
 
-Operator: Planar Normal Vector
+## Trick: Plant Sequence
 
-Operator: Radians To Degrees
+Plants a sequence of items
 
-Operator: Recompose Number
+## Trick: Plant
 
-Operator: Root 
+Plants an item at the given position
 
-Operator: Rotate Vector
+## Trick: Particle Trail
 
-Operator: Signum
+Makes a particle trail from a position along a ray
 
-Operator: Stored Energy
+## Trick: Deploy Elytra
 
-Operator: Truncate
+Deploys the equipped elytra if value within (-1,1)
 
-Operator: Vector Absolute
+## Trick: Broadcast
 
-Operator: Vector Axis Strong Raycast
+Broadcasts a number in a given channel to nearby CADs
 
-Operator: Vector Axis Weak Raycast
+## Trick: Night Vision
 
-Operator: Vector Fallback
+Applies a Night Vision effect
 
-Operator: Vector Strong Raycast
+## Trick: Move Block Sequence
 
-Operator: Vector Weak Raycast
+Moves a sequence of blocks a defined direction, starting with in a position
 
-Operator: Visualize Number
+## Trick: Labeled Debug
 
-Selector: Afflicted by Potions
+Prints out the target, labeled with the comment string
 
-Selector: Caster Battery
+## Trick: Labeled Channeled Debug
 
-Selector: Caster Energy
+Prints out the target labeled with the comment string, replacing any previous prints with the same label
 
-Selector: Charge Density
+## Trick: Freeze Block
 
-Selector: Eidos Timestamp
+Freezes the block at the selected position
 
-Selector: Empty List
+## Trick: Flashbang
 
-Selector: Glowing
+Temporarily dazes your enemies
 
-Selector: Indexed Element
+## Trick: Firework
 
-Selector: Keypad Digit
+Launches a random firework with the specified fuse length
 
-Selector: Last Transmission
+## Trick: Place Directional Block
 
-Selector: Nearby Falling Blocks
+Places a block with a specific direction
 
-Selector: Nearby Players
+## Trick: Detonate
 
-Selector: Nearby Rideables
+Detonates all charges in the radius of the caster
 
-Selector: Success Counter
+## Trick: Channeled Debug
 
-Selector: Visible Entities
+Prints out the target, replacing any previous prints with the same number
 
-Suppressor: Vector
+## Trick: Conjure Text
 
-Trick: Break Loop
+Conjures a holographic text at a given position
 
-Trick: Broadcast
+## Trick: Conjure Star
 
-Trick: Canopy Pulse
+Conjures a light that emits particles along the given ray
 
-Trick: Channeled Debug
+## Trick: Conjure Gravity Block Sequence
 
-Trick: Clairvoyance
+Conjures a block sequence that obeys gravity
 
-Trick: Collapse Block Sequence
+## Trick: Conjure Gravity Block
 
-Trick: Conjure Circle
+Conjures a block that obeys gravity
 
-Trick: Conjure Ethereal Block
+## Trick: Conjure Ethereal Block Sequence
 
-Trick: Conjure Ethereal Block Sequence
+Conjures an ethereal block sequence
 
-Trick: Conjure Gravity Block
+## Trick: Conjure Ethereal Block
 
-Trick: Conjure Gravity Block Sequence
+Conjures an ethereal block at the given position
 
-Trick: Conjure Pulsar
+## Trick: Conjure Circle
 
-Trick: Conjure Pulsar Light
+Conjures a circle at the given position
 
-Trick: Conjure Pulsar Sequence
+## Trick: Collapse Block Sequence
 
-Trick: Conjure Star
+Collapses a sequence of blocks, as if they were sand
 
-Trick: Conjure Text
+## Trick: Undeploy Elytra
 
-Trick: Covering Pulse
+Undeploys a currently deployed elytra if value within (-1,1)
 
-Trick: Deploy Elytra
+## Trick: Clairvoyance
 
-Trick: Detonate
+Dislocates the caster's camera by a set offset
 
-Trick: Emit Note
+## Trick: Break Loop
 
-Trick: Firework
+Stops loop if target is within (-1,1)
 
-Trick: Flashbang
+## Operator: Vector Axis Strong Raycast
 
-Trick: Form Burst
+Gets a raycast side, ignoring nonsolids (max 32)
 
-Trick: Freeze Block
+## Operator: Vector Strong Raycast
 
-Trick: Gathering Pulse
+Gets a raycast result, ignoring nonsolids (max 32)
 
-Trick: Labeled Channeled Debug
+## Selector: Visible Entities
 
-Trick: Labeled Debug
+Selects all entities that an entity has line of sight to
 
-Trick: Move Block Sequence
+## Selector: Last Transmission
 
-Trick: Night Vision
+Gets the last message this CAD received on a given channel
 
-Trick: Particle Trail
+## Selector: Success Counter
 
-Trick: Place Directional Block
+Gets the number of times a spell has been cast in armor
 
-Trick: Plant
+## Selector: Charge Density
 
-Trick: Plant Sequence
+Gets the number of charges around a given radius of a position
 
-Trick: Repair
+## Selector: Nearby Rideables
 
-Trick: Riot
+Selects any nearby rideable entities
 
-Trick: Rotate Block
+## Selector: Nearby Players
 
-Trick: Silence
+Selects players near the given position
 
-Trick: Slot Change
+## Selector: Nearby Falling Blocks
 
-Trick: Slot Match
+Selects any nearby falling blocks
 
-Trick: Smelt Block Sequence
+## Selector: Indexed Element
 
-Trick: Soothe
+Selects an entity from an entity list with a given index
 
-Trick: Spin Chamber
+## Selector: Keypad Digit
 
-Trick: Summon Hail
+Selects the last digit entered with the Keypad Item
 
-Trick: Supress Next Trick
+## Selector: Glowing
 
-Trick: Till
+Selects nearby entities with the glowing effect
 
-Trick: Till Sequence
+## Selector: Empty List
 
-Trick: Undeploy Elytra
+Returns an empty list
 
-Trick: Wild Pulse
+## Selector: Eidos Timestamp
+
+Gets the time since the world began
+
+## Selector: Caster Energy
+
+Gets the caster's current PSI energy level
+
+## Selector: Caster Battery
+
+Gets the caster's current PSI battery level
+
+## Selector: Afflicted by Potions
+
+Selects any entity currently affected by potions
+
+## Operator: Planar Normal Vector
+
+Creates a perpendicular vector to a given axial vector. Equivalent to rotating 2Pi/3 around <1,1,1>
+
+## Operator: Vector Axis Weak Raycast
+
+Gets a raycast side, stopping at liquids (max 32)
+
+## Operator: Vector Weak Raycast
+
+Gets a raycast result, stopping at liquids (max 32)
+
+## Operator: Visualize Number
+
+Produces a string of the given number, formatted with the radix
+
+## Operator: Vector Absolute
+
+Takes the absolute value of all vector values
+
+## Operator: Truncate
+
+Chops off the fractional component of a number
+
+## Operator: Degrees To Radians
+
+Converts degrees to radians
+
+## Operator: Radians To Degrees
+
+Converts radians to degrees
+
+## Operator: Recompose Number
+
+Reconstructs a number according to the pattern in the mask
+
+## Operator: Stored Energy
+
+Checks the current energy stored in a block
+
+## Operator: Root
+
+Takes the nth root of the number
+
+## Operator: Max Output
+
+Checks the max energy/tick a block can output
+
+## Operator: Max Input
+
+Checks the max energy/tick a block can receive
+
+## Operator: Max Energy Stored
+
+Checks the max energy a block can store
+
+## Operator: List Union
+
+Makes a list with all items from either list
+
+## Operator: List Intersection
+
+Makes a list with all items that are in both lists
+
+## Operator: List Exclusion
+
+Makes a list with all items that are in the first list but not the second
+
+## Operator: Is Visible
+
+Checks if an entity has line of sight to another entity
+
+## Operator: Elytra Deployed
+
+Returns 1 if the user is flying an elytra
+
+## Operator: Get Sign Text
+
+Gets the text of a sign at a given position
+
+## Operator: Get Mining Level
+
+Gets the mining level of the block at the specified position
+
+## Operator: Get Metadata
+
+Gets the focused item's current metadata value
+
+## Operator: Get Damage
+
+Gets the focused item's current damage value
+
+## Operator: Get Comment Value
+
+Gets the numeric value of the comment for this piece
+
+## Operator: Get Comment
+
+Gets the comment for this piece
+
+## Operator: Signum
+
+Extracts the sign from the input
+
+## Operator: Evaluate Comment
+
+Evaluates a comment as a mathematical expression
+
+## Operator: Entity Raycast
+
+Raycasts from a given position and returns the first entity it finds
+
+## Operator: Distance From Ground
+
+Gets the distance from a position to the ground
+
+## Operator: Closest To Line
+
+Select the closest entity to the line segment
+
+## Operator: Can Receive Energy
+
+Checks if you can input energy to a block
+
+## Operator: Can Extract Energy
+
+Checks if you can extract energy from a block
+
+## Operator: Bitwise XOR
+
+a ^ b (^ c)
+
+## Operator: Bitwise SHR
+
+a >> b
+
+## Operator: Bitwise SHL
+
+a << b
+
+## Operator: Bitwise OR
+
+a | b (| c)
+
+## Operator: Bitwise NOT
+
+! a
+
+## Operator: Bitwise LSHR
+
+a >>> b
+
+## Operator: Bitwise AND
+
+a & b (& c)
+
+## Macro: Defaulted Vector
+
+Uses the default number if any of the x,y,z are null or don't exist
+
+## Macro: Weak Axis Caster Raycast
+
+A macro for doing a weak axis raycast with caster position and caster look
+
+## Macro: Weak Caster Raycast
+
+A macro for doing a weak raycast with caster position and caster look
+
+## Macro: Strong Axis Caster Raycast
+
+A macro for doing a strong axis raycast with caster position and caster look
+
+## Macro: Strong Caster Raycast
+
+A macro for doing a strong raycast with caster position and caster look
+
+## Macro: Axis Caster Raycast
+
+A macro for doing a raycast with caster position and caster look
+
+## Macro: Caster Raycast
+
+A macro for doing a raycast with caster position and caster look
+
+## Operator: List Size
+
+Gets the number of entities in a list
+
+## Operator: Block Side Solidity
+
+Gets whether the side of a block is solid
+
+## Operator: Block Properties
+
+Gets a data holder for a block
+
+## Operator: Block Light
+
+Gets the light value of a block
+
+## Operator: Block Hardness
+
+Gets the hardness value of a block
+
+## Operator: Block Comparator
+
+Gets the comparator strength a block has
+
+## Cross Connector
+
+Can connect two paths
+
+## Constant: Tau
+
+2Pi
